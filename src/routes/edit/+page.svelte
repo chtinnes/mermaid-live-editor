@@ -1,8 +1,11 @@
 <script lang="ts">
   import Actions from '$/components/Actions.svelte';
+  import AIModelingAssistant from '$/components/AIModelingAssistant.svelte';
   import Card from '$/components/Card/Card.svelte';
+  import CodeGenerationAssistant from '$/components/CodeGenerationAssistant.svelte';
   import DiagramDocButton from '$/components/DiagramDocumentationButton.svelte';
   import Editor from '$/components/Editor.svelte';
+  import FilesBrowser from '$/components/FilesBrowser.svelte';
   import History from '$/components/History/History.svelte';
   import McWrapper from '$/components/McWrapper.svelte';
   import MermaidChartIcon from '$/components/MermaidChartIcon.svelte';
@@ -121,6 +124,12 @@
               {/snippet}
               <Editor {isMobile} />
             </Card>
+
+            <AIModelingAssistant />
+
+            <CodeGenerationAssistant />
+
+            <FilesBrowser />
 
             <div class="group flex flex-wrap justify-between gap-4 sm:gap-6">
               <Preset />

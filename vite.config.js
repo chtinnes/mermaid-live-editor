@@ -31,8 +31,8 @@ export default defineConfig({
     devtoolsJson()
   ],
   envPrefix: 'MERMAID_',
-  server: { port: 3000, host: true },
-  preview: { port: 3000, host: true },
+  server: { port: 3003, host: true },
+  preview: { port: 3003, host: true },
   test: {
     environment: 'jsdom',
     // in-source testing
